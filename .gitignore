@@ -43,3 +43,8 @@ next-env.d.ts
 # Wild Learning
 textbooks/
 
+!.env.example
+/test-results/
+/playwright-report/
+/supabase/.temp/
+
