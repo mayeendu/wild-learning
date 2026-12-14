@@ -1,26 +1,33 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fbfcf8;
+  --foreground: #16211a;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --font-sans: var(--font-hind-siliguri), ui-sans-serif, system-ui, sans-serif;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Wild Learning green: leaves, moss and forest. */
+  --color-wild-50: #f1f8ee;
+  --color-wild-100: #dfefd7;
+  --color-wild-200: #bfdeb1;
+  --color-wild-300: #94c681;
+  --color-wild-400: #6aab55;
+  --color-wild-500: #4b8f39;
+  --color-wild-600: #39722b;
+  --color-wild-700: #2e5a25;
+  --color-wild-800: #274921;
+  --color-wild-900: #1f3a1b;
+
+  /* Accent for highlights and the ICT side. */
+  --color-sun-400: #f2b53c;
+  --color-sun-500: #e09a1a;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
 }
