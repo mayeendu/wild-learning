@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "title": "Wild Learning — Biology and ICT for SSC and HSC",
+    "description": "AI question generator and live quizzes for Biology and ICT teachers and students in Bangladesh."
+  },
+  "header": {
+    "login": "Log in",
+    "dashboard": "Dashboard",
+    "signOut": "Sign out",
+    "language": "বাংলা"
+  },
+  "home": {
+    "heroTitle": "Biology and ICT, made wild and easy",
+    "heroText": "Generate exam questions from the NCTB textbook in minutes, and run live quizzes your class will love.",
+    "ctaStart": "Start free",
+    "subjectsTitle": "Subjects",
+    "biologyTitle": "Biology",
+    "biologyText": "SSC and HSC. Creative questions, MCQs and diagram questions from every chapter.",
+    "ictTitle": "ICT",
+    "ictText": "SSC and HSC. Number systems, logic gates, HTML and C programming questions.",
+    "comingSoon": "Coming soon"
+  },
+  "login": {
+    "title": "Log in to Wild Learning",
+    "subtitle": "Use your Google account. No password needed.",
+    "google": "Continue with Google",
+    "error": "Login failed. Please try again.",
+    "notConfigured": "Login is not set up yet. Add the Supabase keys to .env.local."
+  },
+  "onboarding": {
+    "title": "Tell us about you",
+    "roleLabel": "I am a",
+    "teacher": "Teacher",
+    "student": "Student",
+    "institutionLabel": "School or college",
+    "institutionPlaceholder": "e.g. Rajshahi College",
+    "save": "Continue"
+  },
+  "dashboard": {
+    "welcome": "Welcome, {name}",
+    "loading": "Loading your dashboard…",
+    "generateTitle": "Generate questions",
+    "generateText": "Create CQs and MCQs from your Biology or ICT textbook.",
+    "quizTitle": "Live quiz",
+    "quizText": "Run a quiz in class. Students join with a PIN on their phones.",
+    "comingSoon": "Coming soon"
+  },
+  "footer": {
+    "rights": "© 2026 Wild Learning. Made in Bangladesh."
+  }
+}
